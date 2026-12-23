@@ -45,3 +45,7 @@ python "OgilvySkill/Ogilvy-social-insight-strategy/scripts/analyze_social_commen
 `--source` 和 `--brand` 必填，按这批评论的真实平台和品牌填写。脚本使用 Python 版 jieba。网页里的分词用的是同一套用户词典和情绪词典的 Rust jieba，词边界可能有细小差别；情绪命中按同一套最长匹配规则计算。
 
 Phase 2 和 Phase 3 在网页里完成。脚本故意停在初洗报告，避免把战略句子写进机械层。
+
+## 许可证
+
+本仓库以 MIT 许可证发布，全文见 [LICENSE](LICENSE)。
